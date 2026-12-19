@@ -1,15 +1,14 @@
-# SPDX-FileCopyrightText: Simon Schneegans <code@simonschneegans.de>
-# SPDX-License-Identifier: CC0-1.0
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-web/
+.vite/
+coverage/
+*.nimiapp
 
-.direnv
-.vscode
-.webpack
-node_modules
-build
-out
-bin
+# Local & editor artifacts
+.nimi/local/
+.local/
 .DS_Store
-.codegpt
-
-test-results
-playwright-report
+Thumbs.db
+*.log
