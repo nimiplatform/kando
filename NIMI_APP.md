@@ -37,6 +37,6 @@ When connected to Nimi Runtime, Kando passively exposes the local integration `i
 
 ## Help & Upstream Project
 
-- Kando Nimi adaptation & issue tracker: https://github.com/nimiplatform/kando/issues
+- [Nimi fork](https://github.com/nimiplatform/kando) · [Report an issue](https://github.com/nimiplatform/nimi/issues)
 - Upstream Kando project (MIT License): https://github.com/kando-menu/kando
 - Upstream Kando documentation & guides: https://kando.menu/

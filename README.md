@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [kando-menu/kando](https://github.com/kando-menu/kando)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Kando (Nimi v2 Web Studio)
 
 Local-first **Radial Pie-Menu Designer & Marking-Menu Gesture Simulator** adapted from upstream [kando-menu/kando](https://github.com/kando-menu/kando) (baseline commit `cb6171b`, MIT License) for Nimi v2 (`managed-web` + `web`).
